@@ -56,14 +56,14 @@
   ],
   "redirects": [
     {
-      "source": "/:path*",
+      "source": "/(.*)",
       "has": [
         {
           "type": "host",
           "value": "www.mediamozak.com"
         }
       ],
-      "destination": "https://mediamozak.com/:path*",
+      "destination": "https://mediamozak.com/$1",
       "statusCode": 301
     }
   ]
